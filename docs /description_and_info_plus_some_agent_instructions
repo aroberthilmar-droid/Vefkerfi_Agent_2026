@@ -21,4 +21,4 @@ Agent á að útskýra svo við vitum hvað er að gerast með verkafnið og eru
 Dæmi um stórar ákvörðun er, að eyða gögnum, að eyða file sem myndi hafa cascade effect á önnur files, ef breyting hefur áhryf á verkafnið í leiðum sem það er öðruvísi en upprunnulega hugmynd verkafnsins.
 Agent mun safna sumum gögnum af netinu og setja það í folder af gögnum.
 Agent á ekki að downloada mods og patches, það á að setja in link að modinnu.
-
+Agent á að gefa lista af files sem voru breytt í verkafninu.
