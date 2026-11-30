@@ -20,7 +20,7 @@
 
 **Hvað þarf agentinn að vita um verkefnið, notendur eða kerfið?**
 
-> [síðan mun geyma fullt af mods og patches fyrir gamla leiki sem virka ekki á nýjustu tölvum]
+> [síðan mun geyma fullt af links að mods og patches fyrir gamla leiki sem virka ekki á nýjustu tölvum]
 
 ## 04. Verkefnislýsing (Task Description)
 
@@ -42,7 +42,7 @@
 
 **Hvað á agentinn EKKI að breyta eða gera?**
 
-- [Það sem má ekki snerta files sem eiga ekki við verkafnið en það má breyta skjölum sem Agent bjó til. Nema ef það er neyð og agent þarf eitthvað ]
+- [Það sem má ekki snerta files sem eiga ekki við verkafnið en það má breyta skjölum sem Agent bjó til. Nema ef það er neyð og agent þarf eitthvað en þá spyr agent um leyfi]
 
 ## 07. Kröfur og takmarkanir (Constraints)
 
@@ -69,7 +69,7 @@
 
 **Hvaða skjöl, dæmi eða núverandi kóða á agentinn að fylgja?**
 
-- [gera það sem description_and_info file segir]
+- [gera það sem description_and_info_plus_some_agent_instructions file segir]
 
 ---
 
