@@ -26,9 +26,9 @@
 
 **Hvað á agentinn nákvæmlega að gera? Skiptu stórum verkum niður.**
 
-1. [forrita kóðan sem gera hlutina sem er biðið um að búa til og fara yfir hann til að vera viss um að allt passar saman]
+1. [forrita kóðan sem gera hlutina sem er biðið um að búa til]
 2. [setja gögn í síðuna]
-3. []
+3. [fara yfir kóðan hann til að vera viss um að allt passar saman]
 
 ## 05. Umfang (Scope)
 
@@ -96,8 +96,8 @@
 
 **Hvaða skrár, virkni, skjöl eða niðurstöður eiga að liggja fyrir?**
 
-- [ ] [Afhending 1]
-- [ ] [Afhending 2]
+- [hafa kóðan sem gerir síðuna á einum stað ] [Afhending 1]
+- [hafa gögnin sem verða í síðuni á öðrum stað ] [Afhending 2]
 
 ## 14. Skýrslugjöf (Reporting)
 
