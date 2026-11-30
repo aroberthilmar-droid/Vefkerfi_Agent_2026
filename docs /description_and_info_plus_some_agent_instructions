@@ -17,4 +17,7 @@ litirnir eiga að vera svartur sem aðal litur og golden-amber sem accent litur 
 user þarf að signa in til að geta notað save feature.
 hafa síðuna í nútíma vefforritunar mál.
 Ef stór áhvörðun er tekin á agent að útskýra af hverju?
+Agent á að útskýra svo við vitum hvað er að gerast með verkafnið og erum ekki 100% blind með vinnu verkafnsins og til að hafa betri skilning.
+Dæmi um stórar ákvörðun er, að eyða gögnum, að eyða file sem myndi hafa cascade effect á önnur files, ef breyting hefur áhryf á verkafnið í leiðum sem það er öðruvísi en upprunnulega hugmynd verkafnsins.
+
 
