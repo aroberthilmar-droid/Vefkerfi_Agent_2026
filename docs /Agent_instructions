@@ -48,7 +48,7 @@
 
 **Tækni, stíll, tungumál, öryggi, samþykki, tími o.s.frv.**
 
-- [Krafa eða takmörkun]
+- [gera verkafnið á ensku]
 
 ## 08. Samþykktarskilyrði (Acceptance Criteria)
 
@@ -63,7 +63,7 @@
 **Hvernig á að prófa að niðurstaðan uppfylli skilyrðin?**
 
 - [ leita með searchbar] [Prófun og vænt niðurstaða]
-- [ ] [Prófun og vænt niðurstaða]
+- [ prðofa checkboxes] [Prófun og vænt niðurstaða]
 
 ## 10. Heimildir og viðmið (References)
 
@@ -80,14 +80,14 @@
 1. [skoða núverandi stöðu]
 2. [leggja fram stutta áætlun]
 3. [prófa og yfirfara]
-4. [breyta kóða sem er eitthvað að í]
+4. [breyta kóða sem er eitthvað að hjá]
 
 ## 12. Heimildir og ákvörðunarmörk (Permissions)
 
 **Hvað má agentinn gera sjálfur? Hvenær þarf að spyrja fyrst?**
 
 **Agentinn má:**
-- [Leyfð aðgerð]
+- [agent má búa til files fyrir verkafnið en þarf að fá leyfi til að eyða files jafnvel files sam agent bjó til sjálfur alltaf hafa backup af gögnum sem verða í gagnagrunni]
 
 **Agentinn verður að spyrja áður en hann:**
 - [Aðgerð sem krefst samþykkis]
