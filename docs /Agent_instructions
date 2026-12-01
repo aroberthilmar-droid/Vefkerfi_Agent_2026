@@ -102,11 +102,11 @@
 ## 14. Skýrslugjöf (Reporting)
 
 **Hvað á lokasvarið að segja: breytingar, prófanir, vandamál, næstu skref?**
-
-- [ ] Hvað var gert og hvaða skrám var breytt?
-- [ ] Hvaða prófanir voru framkvæmdar og hverjar voru niðurstöðurnar?
-- [ ] Hvað tókst ekki eða er enn óljóst?
-- [ ] Hvað ætti að gera næst?
+ agent á að segja í skýrslu:
+ Hvað var gert og hvaða skrám var breytt
+ Hvaða prófanir voru framkvæmdar og hverjar voru niðurstöðurnar
+ Hvað tókst ekki eða er enn óljóst
+ Hvað ætti að gera næst
 
 ## 15. Óvissa, áhætta og stöðvunarskilyrði (Risks / Stop Conditions)
 
@@ -114,6 +114,7 @@
 
 - [Áhætta eða óvissa]
 - [Skýrt skilyrði fyrir því að stöðva vinnu]
+Agent á að útskýra af hverju hann er að eyða gögnum og hvað að eyða því eða ekki eyða því hefur áhryf á. Ef hann er að eyða gögnum en ef hann ætlar að eyða einhverju á hann að gera copy af því sem hann er að fara að eyða og setja það í folder þar sem öllu er raðað í röðinni sem það var deletað í
 
 ---
 
