@@ -3,6 +3,7 @@ Síða sem hjálpar notendum að láta gamla leiki virka á nýrri tölvum.
   Mun virka eins og wikapedia fyrir gamla leiki og gefur lista af mods og hvað þau laga til dæmis windows compatability eða DirectX vandamál.
   Notendur eiga að geta valið hvað er að leiknum sem þau eru að reyna að spila, svo mun það sýna mest líklegasta vandamálið.
   Síðan mun gefa links að mods til að laga leikin.
+  (gögn verða ekki)
 
   Functional Requirements:
 FR01. user gettur valið hvað er að leiknum með að checka boxes sem munu ákveða hvaða mods henta notandanum mest.
@@ -24,3 +25,5 @@ Dæmi um stórar ákvörðun er, að eyða gögnum, að eyða file sem myndi haf
 Agent mun safna sumum gögnum af netinu og setja það í folder af gögnum.
 Agent á ekki að downloada mods og patches, það á að setja in link að modinnu.
 Agent á að gefa lista af files sem voru breytt í verkafninu.
+
+  Gögn vanta.
