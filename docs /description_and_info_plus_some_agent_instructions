@@ -25,5 +25,7 @@ Dæmi um stórar ákvörðun er, að eyða gögnum, að eyða file sem myndi haf
 Agent mun safna sumum gögnum af netinu og setja það í folder af gögnum.
 Agent á ekki að downloada mods og patches, það á að setja in link að modinnu.
 Agent á að gefa lista af files sem voru breytt í verkafninu.
+Nota naming conventions til að nefna og raða files og folders í verkafninu,
+byrja svo verkafnið á að bara lesa allt sem er hægt að lesa í verkafninu.
 
   Gögn vanta.
